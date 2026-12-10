@@ -1,0 +1,639 @@
+{
+ "lines": [
+  {
+   "id": "gojo-draw-9db078",
+   "text": "NOTICE! Satoru Gojo has entered the draft! All players are advised to stop panicking. That is not a rule, just advice!",
+   "when": "Satoru Gojo drawn"
+  },
+  {
+   "id": "gojo-mind-813817",
+   "text": "Gojo in MIND?! The man who said 'nah, I'd win' and then... Kogane is not allowed to finish that sentence!",
+   "when": "Satoru Gojo on Mind"
+  },
+  {
+   "id": "gojo-body-2e7c9d",
+   "text": "Rule check! Putting the strongest sorcerer in BODY is technically legal. Kogane is filing a complaint anyway!",
+   "when": "Satoru Gojo on Body"
+  },
+  {
+   "id": "gojo-domain-e9c05c",
+   "text": "Unlimited Void placed in DOMAIN! Kogane has received infinite information and needs to lie down!",
+   "when": "Satoru Gojo on Domain"
+  },
+  {
+   "id": "gojo-speed-24b502",
+   "text": "Gojo in SPEED! He teleported into the slot before you tapped it! Kogane's timer reads negative seconds!",
+   "when": "Satoru Gojo on Speed"
+  },
+  {
+   "id": "sukuna-draw-1b1e46",
+   "text": "ALERT! The King of Curses has joined the game! Kogane recommends you do NOT make eye contact. With any of his four eyes!",
+   "when": "Ryomen Sukuna drawn"
+  },
+  {
+   "id": "sukuna-mind-e409c1",
+   "text": "Sukuna in MIND! He planned this pick a thousand years ago and he is still disappointed in you!",
+   "when": "Ryomen Sukuna on Mind"
+  },
+  {
+   "id": "sukuna-body-6d1187",
+   "text": "Four arms in BODY! Kogane counted twice. Yes, four. Points awarded per arm! That is not a rule, Kogane panicked!",
+   "when": "Ryomen Sukuna on Body"
+  },
+  {
+   "id": "sukuna-tech-4a3c95",
+   "text": "Dismantle AND Cleave in TECHNIQUE! Points awarded! Kogane has been cut into a very neat cube!",
+   "when": "Ryomen Sukuna on Cursed Technique"
+  },
+  {
+   "id": "sukuna-domain-70479b",
+   "text": "Malevolent Shrine placed in DOMAIN! It has no barrier! It does not NEED a barrier! Kogane is being diced as we speak!",
+   "when": "Ryomen Sukuna on Domain"
+  },
+  {
+   "id": "yuta-draw-6a355a",
+   "text": "NOTICE! Yuta Okkotsu has been drawn! Rika is also here. Rika does not like you. Please pick carefully!",
+   "when": "Yuta Okkotsu drawn"
+  },
+  {
+   "id": "yuta-ce-ff5f6d",
+   "text": "Yuta in CURSED ENERGY! His reserves are bigger than Gojo's! Kogane checked the numbers and then hid!",
+   "when": "Yuta Okkotsu on Cursed Energy"
+  },
+  {
+   "id": "yuta-tech-e8c7aa",
+   "text": "Copy in TECHNIQUE! He copied Kogane's announcer job too. Kogane is now unemployed. Points awarded anyway!",
+   "when": "Yuta Okkotsu on Cursed Technique"
+  },
+  {
+   "id": "yuta-domain-e99322",
+   "text": "Authentic Mutual Love in DOMAIN! A domain full of swords and LOVE! Kogane is crying a little!",
+   "when": "Yuta Okkotsu on Domain"
+  },
+  {
+   "id": "toji-draw-128056",
+   "text": "WARNING! Toji Fushiguro has been drawn! He has zero cursed energy and somehow that is the scariest thing on this list!",
+   "when": "Toji Fushiguro drawn"
+  },
+  {
+   "id": "toji-body-aff8a3",
+   "text": "Heavenly Restriction in BODY! Max physical stats! Kogane suggests nobody tell him he got drafted!",
+   "when": "Toji Fushiguro on Body"
+  },
+  {
+   "id": "toji-ce-a4369a",
+   "text": "ERROR! ERROR! Toji has ZERO cursed energy! Zero points awarded! Kogane did the math twice and it is still zero!",
+   "when": "Toji Fushiguro on Cursed Energy"
+  },
+  {
+   "id": "toji-domain-6e0b65",
+   "text": "Toji in DOMAIN?! He does not have one! He does not WANT one! He will just walk in and stab the person inside!",
+   "when": "Toji Fushiguro on Domain"
+  },
+  {
+   "id": "toji-speed-c0fb6f",
+   "text": "Toji placed in SPEED! Kogane tried to announce it but he was already behind you! Points awarded to a blur!",
+   "when": "Toji Fushiguro on Speed"
+  },
+  {
+   "id": "kenjaku-draw-bbfdd5",
+   "text": "NOTICE! Kenjaku has entered the draft! Please do not ask about the stitches. Kogane asked once. Kogane regrets it!",
+   "when": "Kenjaku drawn"
+  },
+  {
+   "id": "kenjaku-mind-744dfd",
+   "text": "A thousand-year plan placed in MIND! Kogane has checked the records: this pick was scheduled in the Heian era!",
+   "when": "Kenjaku on Mind"
+  },
+  {
+   "id": "kenjaku-body-25b2f2",
+   "text": "Kenjaku in BODY? Which body? He has had like twelve! Kogane is awarding points to whoever he is wearing today!",
+   "when": "Kenjaku on Body"
+  },
+  {
+   "id": "yuji-mind-b74fdf",
+   "text": "Yuji in MIND! What's your type of woman? Doesn't matter, he is a big brother now and he will win anyway!",
+   "when": "Yuji Itadori on Mind"
+  },
+  {
+   "id": "yuji-body-91d535",
+   "text": "Yuji in BODY! He threw a shot put into a soccer goal in gym class! Kogane has added a new sport to the rules!",
+   "when": "Yuji Itadori on Body"
+  },
+  {
+   "id": "yuji-speed-6656cc",
+   "text": "Yuji in SPEED! He runs 50 meters in three seconds! Kogane says that's illegal, but the rules allow it!",
+   "when": "Yuji Itadori on Speed"
+  },
+  {
+   "id": "megumi-body-1d01c3",
+   "text": "Megumi in BODY?! He loses every fight and then summons a dog! Kogane is concerned for this child!",
+   "when": "Megumi Fushiguro on Body"
+  },
+  {
+   "id": "megumi-tech-7378df",
+   "text": "Ten Shadows in TECHNIQUE! With this treasure, I summon... a perfect pick! Points awarded!",
+   "when": "Megumi Fushiguro on Cursed Technique"
+  },
+  {
+   "id": "megumi-domain-a1e7c6",
+   "text": "Chimera Shadow Garden in DOMAIN! It is incomplete! Just like Megumi's will to live! Points awarded anyway!",
+   "when": "Megumi Fushiguro on Domain"
+  },
+  {
+   "id": "geto-mind-16b31b",
+   "text": "Geto in MIND! A galaxy-brain cult leader! Kogane would join his cult if Kogane were not a shikigami!",
+   "when": "Suguru Geto on Mind"
+  },
+  {
+   "id": "geto-tech-b98f68",
+   "text": "Cursed Spirit Manipulation in TECHNIQUE! He swallows curses! They taste like vomit rags! Points awarded!",
+   "when": "Suguru Geto on Cursed Technique"
+  },
+  {
+   "id": "geto-domain-f64702",
+   "text": "Geto in DOMAIN?! He never showed one! Kogane is checking with Kenjaku... Kenjaku says no comment!",
+   "when": "Suguru Geto on Domain"
+  },
+  {
+   "id": "mahito-tech-e4ef13",
+   "text": "Idle Transfiguration in TECHNIQUE! He reshapes souls! Kogane is keeping its soul in its pocket for now!",
+   "when": "Mahito on Cursed Technique"
+  },
+  {
+   "id": "mahito-domain-dbc45b",
+   "text": "Self-Embodiment of Perfection in DOMAIN! One touch and you are a modern art piece! Points awarded!",
+   "when": "Mahito on Domain"
+  },
+  {
+   "id": "jogo-mind-555449",
+   "text": "Jogo in MIND?! He picked a fight with Gojo AND Sukuna! In the SAME arc! Kogane has notes!",
+   "when": "Jogo on Mind"
+  },
+  {
+   "id": "jogo-ce-37394a",
+   "text": "Jogo in CURSED ENERGY! He has a volcano for a head! Kogane is announcing from a safe distance!",
+   "when": "Jogo on Cursed Energy"
+  },
+  {
+   "id": "jogo-domain-5ffc77",
+   "text": "Coffin of the Iron Mountain in DOMAIN! Sure-hit lava! Kogane's feet are getting warm!",
+   "when": "Jogo on Domain"
+  },
+  {
+   "id": "hakari-body-8a60dd",
+   "text": "Hakari in BODY! He hit the jackpot and is now immortal for four minutes! Kogane is not checking the math!",
+   "when": "Kinji Hakari on Body"
+  },
+  {
+   "id": "hakari-domain-aed2ac",
+   "text": "JACKPOT! Hakari in DOMAIN! Idle Death Gamble paid out! Kogane is dancing! Tururu, tururu, tururu!",
+   "when": "Kinji Hakari on Domain"
+  },
+  {
+   "id": "higuruma-mind-ce816a",
+   "text": "Higuruma in MIND! A lawyer who learned jujutsu in twelve days! Kogane has read the rules for months!",
+   "when": "Hiromi Higuruma on Mind"
+  },
+  {
+   "id": "higuruma-body-ea133d",
+   "text": "Higuruma in BODY?! OBJECTION! The court finds this pick guilty of being a terrible decision!",
+   "when": "Hiromi Higuruma on Body"
+  },
+  {
+   "id": "higuruma-domain-af9489",
+   "text": "Deadly Sentencing in DOMAIN! Court is in session! Kogane pleads guilty to everything just to be safe!",
+   "when": "Hiromi Higuruma on Domain"
+  },
+  {
+   "id": "todo-mind-f6e22f",
+   "text": "New rule added! Every player must now state their type of woman. Todo in MIND is approved by Kogane!",
+   "when": "Aoi Todo on Mind"
+  },
+  {
+   "id": "todo-tech-b6b032",
+   "text": "Boogie Woogie in TECHNIQUE! *clap* Wait, where did Kogane go? *clap* Kogane is back! Points awarded!",
+   "when": "Aoi Todo on Cursed Technique"
+  },
+  {
+   "id": "todo-domain-97f22a",
+   "text": "Todo in DOMAIN?! He has no domain, but he has a BEST FRIEND! That is not a domain! Kogane checked!",
+   "when": "Aoi Todo on Domain"
+  },
+  {
+   "id": "choso-mind-5cc87e",
+   "text": "Choso in MIND! His big idea is that everyone is his little brother! Kogane is now his little brother too!",
+   "when": "Choso on Mind"
+  },
+  {
+   "id": "choso-tech-0df59e",
+   "text": "Blood Manipulation in TECHNIQUE! Piercing Blood! Kogane would like to ask who gave him permission to be cool!",
+   "when": "Choso on Cursed Technique"
+  },
+  {
+   "id": "nanami-mind-f7c6c4",
+   "text": "Nanami in MIND! A sorcerer who hates his job! Kogane respects it! Kogane also hates its job!",
+   "when": "Kento Nanami on Mind"
+  },
+  {
+   "id": "nanami-body-f21334",
+   "text": "Nanami in BODY! Overtime has started! Ratio technique hits at 7 to 3! Points awarded at time and a half!",
+   "when": "Kento Nanami on Body"
+  },
+  {
+   "id": "nanami-domain-980652",
+   "text": "Nanami in DOMAIN?! He is a salaryman, not a domain guy! He would rather go home on time!",
+   "when": "Kento Nanami on Domain"
+  },
+  {
+   "id": "kashimo-tech-07e214",
+   "text": "Mythical Beast Amber in TECHNIQUE! Max power, one use only! Kogane respects a man with no backup plan!",
+   "when": "Hajime Kashimo on Cursed Technique"
+  },
+  {
+   "id": "kashimo-speed-9bbbe7",
+   "text": "Kashimo in SPEED! He is literally made of lightning! Kogane got shocked just reading his file!",
+   "when": "Hajime Kashimo on Speed"
+  },
+  {
+   "id": "yuki-mind-6dab25",
+   "text": "Yuki in MIND! First question: what's your type of man? Second question: why is this pick so good?",
+   "when": "Yuki Tsukumo on Mind"
+  },
+  {
+   "id": "yuki-tech-9b7f2b",
+   "text": "Star Rage in TECHNIQUE! Virtual mass! She made herself a black hole! Kogane is being pulled in! Help!",
+   "when": "Yuki Tsukumo on Cursed Technique"
+  },
+  {
+   "id": "naoya-mind-a56e06",
+   "text": "Naoya in MIND?! His one thought is that he is better than everyone! Kogane disagrees! Respectfully!",
+   "when": "Naoya Zenin on Mind"
+  },
+  {
+   "id": "naoya-speed-1ce8df",
+   "text": "Projection Sorcery in SPEED! 24 frames per second! Kogane blinked and Naoya was already insulting you!",
+   "when": "Naoya Zenin on Speed"
+  },
+  {
+   "id": "maki-body-3b3d48",
+   "text": "Maki in BODY! She brought a spear, a staff, a sword and an attitude! Points awarded! Kogane apologizes for nothing!",
+   "when": "Maki Zenin on Body"
+  },
+  {
+   "id": "maki-ce-199d1b",
+   "text": "Maki in CURSED ENERGY?! She needs GLASSES to see curses! Zero points awarded! The Zenin clan is laughing at you!",
+   "when": "Maki Zenin on Cursed Energy"
+  },
+  {
+   "id": "maki-speed-6ffe04",
+   "text": "Maki in SPEED! No cursed energy, all cardio! Kogane respects the grind!",
+   "when": "Maki Zenin on Speed"
+  },
+  {
+   "id": "hanami-mind-61d591",
+   "text": "Hanami in MIND! A tree who just wants humans to leave! Honestly? Kogane gets it!",
+   "when": "Hanami on Mind"
+  },
+  {
+   "id": "hanami-domain-0d7ea6",
+   "text": "Ceremonial Sea of Light in DOMAIN! Flowers everywhere! Kogane has allergies! Points awarded! Achoo!",
+   "when": "Hanami on Domain"
+  },
+  {
+   "id": "uraume-mind-12ed74",
+   "text": "Uraume in MIND! Their only plan is 'whatever Sukuna wants'! Kogane admires the loyalty!",
+   "when": "Uraume on Mind"
+  },
+  {
+   "id": "uraume-tech-b62618",
+   "text": "Ice Formation in TECHNIQUE! Frost Calm! Kogane is now a popsicle and will announce slowly!",
+   "when": "Uraume on Cursed Technique"
+  },
+  {
+   "id": "nobara-mind-5fb3df",
+   "text": "Nobara in MIND! She came from the countryside for Tokyo shopping and stayed for violence! Kogane approves!",
+   "when": "Nobara Kugisaki on Mind"
+  },
+  {
+   "id": "nobara-tech-dfbc5d",
+   "text": "Straw Doll in TECHNIQUE! Resonance! She hammered a nail and somebody else felt it! Points awarded!",
+   "when": "Nobara Kugisaki on Cursed Technique"
+  },
+  {
+   "id": "inumaki-mind-120a32",
+   "text": "Inumaki in MIND! His only words are rice ball fillings! Salmon! Kelp! Kogane thinks that means yes!",
+   "when": "Toge Inumaki on Mind"
+  },
+  {
+   "id": "inumaki-tech-e86444",
+   "text": "Cursed Speech in TECHNIQUE! He said 'don't move' and now Kogane can't move! Points... awarded... help...!",
+   "when": "Toge Inumaki on Cursed Technique"
+  },
+  {
+   "id": "panda-body-40a4dd",
+   "text": "Panda in BODY! He is a panda! He has three cores! Kogane says it is NOT a panda. It IS a panda!",
+   "when": "Panda on Body"
+  },
+  {
+   "id": "panda-domain-08ac06",
+   "text": "Panda in DOMAIN?! He does not have one! Kogane is checking the bamboo forest! Still no!",
+   "when": "Panda on Domain"
+  },
+  {
+   "id": "meimei-mind-6a325b",
+   "text": "Mei Mei in MIND! She will help you for a fee! Kogane has been billed for this announcement!",
+   "when": "Mei Mei on Mind"
+  },
+  {
+   "id": "meimei-tech-f55b01",
+   "text": "Bird Strike in TECHNIQUE! She sent a crow on a kamikaze mission! Kogane will be next if it does not get paid!",
+   "when": "Mei Mei on Cursed Technique"
+  },
+  {
+   "id": "ishigori-mind-bde76b",
+   "text": "Ishigori in MIND?! His plan is 'big beam'! Kogane wants to say no but it was a very big beam!",
+   "when": "Ryu Ishigori on Mind"
+  },
+  {
+   "id": "ishigori-ce-b5593b",
+   "text": "Ishigori in CURSED ENERGY! Granite Blast! His output is the biggest in history! Kogane's hair is gone!",
+   "when": "Ryu Ishigori on Cursed Energy"
+  },
+  {
+   "id": "dagon-mind-4c25ed",
+   "text": "Dagon in MIND! He was a cursed womb for most of his life! Kogane thinks he is still catching up!",
+   "when": "Dagon on Mind"
+  },
+  {
+   "id": "dagon-domain-77f1cc",
+   "text": "Horizon of the Captivating Skandha in DOMAIN! A beach full of shikigami fish! Kogane forgot its sunscreen!",
+   "when": "Dagon on Domain"
+  },
+  {
+   "id": "yaga-mind-866ca7",
+   "text": "Yaga in MIND! The principal! Kogane will now sit up straight and stop announcing during class!",
+   "when": "Masamichi Yaga on Mind"
+  },
+  {
+   "id": "yaga-tech-39ef45",
+   "text": "Yaga in TECHNIQUE! Cursed Corpses! He makes plushies that fight! Kogane would like one!",
+   "when": "Masamichi Yaga on Cursed Technique"
+  },
+  {
+   "id": "takaba-draw-a8c8c1",
+   "text": "NOTICE! A comedian has entered the draft! Kogane does not understand comedy! Please laugh at the right time!",
+   "when": "Fumihiko Takaba drawn"
+  },
+  {
+   "id": "takaba-mind-40244f",
+   "text": "Takaba in MIND?! His best idea is a pun! Kogane did not laugh! Kogane was the only one who did not laugh!",
+   "when": "Fumihiko Takaba on Mind"
+  },
+  {
+   "id": "takaba-tech-cecb09",
+   "text": "Reviewing rules... the comedian in TECHNIQUE is... CORRECT?! Kogane does not get the joke but the points are real!",
+   "when": "Fumihiko Takaba on Cursed Technique"
+  },
+  {
+   "id": "miwa-tech-a71f8e",
+   "text": "Miwa in TECHNIQUE?! She does not have one! She has a sword and a dream! Kogane respects the dream!",
+   "when": "Kasumi Miwa on Cursed Technique"
+  },
+  {
+   "id": "miwa-domain-2c73ac",
+   "text": "Miwa in DOMAIN?! She has a Simple Domain! That does NOT count! Kogane is sorry, Miwa!",
+   "when": "Kasumi Miwa on Domain"
+  },
+  {
+   "id": "junpei-mind-f02ab1",
+   "text": "Junpei in MIND! He took advice from Mahito! Kogane recommends you never do that! Ever!",
+   "when": "Junpei Yoshino on Mind"
+  },
+  {
+   "id": "junpei-body-dba7fd",
+   "text": "Junpei in BODY?! He is a movie fan, not a fighter! Kogane is sending him home to watch a film!",
+   "when": "Junpei Yoshino on Body"
+  },
+  {
+   "id": "ijichi-draw-140ba5",
+   "text": "Notice! Kiyotaka Ijichi has been drawn! He is here to drive the car. Kogane wishes you luck. You will need it!",
+   "when": "Kiyotaka Ijichi drawn"
+  },
+  {
+   "id": "ijichi-mind-84a3cc",
+   "text": "Ijichi in MIND! Correct! He is the only one who reads the paperwork! Kogane salutes a fellow office worker!",
+   "when": "Kiyotaka Ijichi on Mind"
+  },
+  {
+   "id": "ijichi-body-303995",
+   "text": "Ijichi in BODY?! He just got a call from Gojo and fainted! Kogane is calling an ambulance!",
+   "when": "Kiyotaka Ijichi on Body"
+  },
+  {
+   "id": "ijichi-domain-58c778",
+   "text": "Ijichi in DOMAIN?! His domain is the driver's seat! Gojo will slap him for this! Points barely awarded!",
+   "when": "Kiyotaka Ijichi on Domain"
+  },
+  {
+   "id": "generic-great-92089a",
+   "text": "Points awarded! Big points! Kogane is very excited and that is not in the rules!",
+   "when": "Generic: great"
+  },
+  {
+   "id": "generic-great-7e9b1c",
+   "text": "NOTICE! An excellent placement has been detected! Kogane approves!",
+   "when": "Generic: great"
+  },
+  {
+   "id": "generic-great-289b99",
+   "text": "Rule check complete! That pick is a certified Special Grade move!",
+   "when": "Generic: great"
+  },
+  {
+   "id": "generic-great-2c00a5",
+   "text": "New rule added: that was a great pick! Kogane made the rule just now!",
+   "when": "Generic: great"
+  },
+  {
+   "id": "generic-okay-ea6225",
+   "text": "Points awarded! A normal amount! Kogane has no further comment!",
+   "when": "Generic: okay"
+  },
+  {
+   "id": "generic-okay-74e838",
+   "text": "Placement accepted. It is fine. Kogane has seen better and worse!",
+   "when": "Generic: okay"
+  },
+  {
+   "id": "generic-okay-2ef94d",
+   "text": "Hmm! Grade 2 decision! Kogane is not mad! Kogane is not impressed either!",
+   "when": "Generic: okay"
+  },
+  {
+   "id": "generic-okay-6e6204",
+   "text": "Rule check: legal! Exciting? No! Points awarded anyway!",
+   "when": "Generic: okay"
+  },
+  {
+   "id": "generic-bad-a207e8",
+   "text": "ERROR! Kogane has detected a terrible placement! Minimal points awarded!",
+   "when": "Generic: bad"
+  },
+  {
+   "id": "generic-bad-1e6aa1",
+   "text": "WARNING! That pick has been flagged by the Culling Game committee!",
+   "when": "Generic: bad"
+  },
+  {
+   "id": "generic-bad-296492",
+   "text": "Points awarded: almost none! Kogane is very disappointed in you!",
+   "when": "Generic: bad"
+  },
+  {
+   "id": "generic-bad-21cf44",
+   "text": "NOTICE! You have been domain-expanded on by your own decisions!",
+   "when": "Generic: bad"
+  },
+  {
+   "id": "generic-secret-843ffc",
+   "text": "WAIT! WAIT! Kogane is re-reading the rules! That is... correct?! Hidden points unlocked!",
+   "when": "Generic: secret"
+  },
+  {
+   "id": "generic-hypeDraw-3f4dca",
+   "text": "NOTICE! A Special Grade has entered the draft! Please do not waste them!",
+   "when": "Generic: hypeDraw"
+  },
+  {
+   "id": "generic-hypeDraw-3dbfe3",
+   "text": "ALERT! Huge cursed energy detected! Kogane recommends you pick wisely!",
+   "when": "Generic: hypeDraw"
+  },
+  {
+   "id": "generic-guaranteed-2ede5a",
+   "text": "Pity rule activated! Kogane has added a strong sorcerer so this run is not a total disaster. You are welcome!",
+   "when": "Generic: guaranteed"
+  },
+  {
+   "id": "blackflash-ea54d4",
+   "text": "BLACK FLASH! Cursed energy hit within a millionth of a second! Kogane is shaking! Bonus aura awarded!",
+   "when": "Black Flash"
+  },
+  {
+   "id": "blackflash-24db0b",
+   "text": "BLACK FLASH! The sparks are black! The sparks are BLACK! Bonus aura! Kogane saw it with its own eyes!",
+   "when": "Black Flash"
+  },
+  {
+   "id": "blackflash-6adcf4",
+   "text": "NOTICE! A Black Flash has occurred! The sorcerer is now in the zone! Kogane is also in the zone!",
+   "when": "Black Flash"
+  },
+  {
+   "id": "clash-clash-05cba3",
+   "text": "DOMAIN CLASH DETECTED! Two barriers enter, one barrier leaves! Kogane is backing slowly out of the colony!",
+   "when": "1v1 Domain Clash: clash"
+  },
+  {
+   "id": "clash-clash-7ae2b4",
+   "text": "NOTICE! Two Domain Expansions at once! The sure-hit effects are fighting! Kogane is hiding behind a rock!",
+   "when": "1v1 Domain Clash: clash"
+  },
+  {
+   "id": "clash-oneSided-9c47e8",
+   "text": "One domain versus no domain! Somebody just got domain-expanded on! Kogane is so sorry!",
+   "when": "1v1 Domain Clash: oneSided"
+  },
+  {
+   "id": "clash-none-8128e1",
+   "text": "Domain check: neither team has a domain! Two people standing in an empty room! Kogane is bored!",
+   "when": "1v1 Domain Clash: none"
+  },
+  {
+   "id": "solo-perfect-d87e9c",
+   "text": "PERFECT! Kogane has nothing to correct! The Culling Game committee is giving you a standing ovation!",
+   "when": "Solo result: perfect"
+  },
+  {
+   "id": "solo-elite-541ba6",
+   "text": "Excellent drafting! A few points left on the table, but Kogane will allow it!",
+   "when": "Solo result: elite"
+  },
+  {
+   "id": "solo-solid-c8a196",
+   "text": "A respectable team! Grade 1 work! Not Special Grade. Not yet!",
+   "when": "Solo result: solid"
+  },
+  {
+   "id": "solo-mid-b6e769",
+   "text": "Kogane is not angry. Kogane is just... recalculating your life choices!",
+   "when": "Solo result: mid"
+  },
+  {
+   "id": "solo-bad-005d9d",
+   "text": "NOTICE! This team has been disqualified for crimes against jujutsu! Please try again!",
+   "when": "Solo result: bad"
+  },
+  {
+   "id": "showdown-copycat-474c61",
+   "text": "You BOTH picked the same sorcerer?! COPYCATS! No points gained! Kogane is writing you both up!",
+   "when": "1v1 showdown: copycat"
+  },
+  {
+   "id": "showdown-tie-48d7d4",
+   "text": "DEAD EVEN! Same points on both sides! Kogane checked the rules and they do not cover this!",
+   "when": "1v1 showdown: tie"
+  },
+  {
+   "id": "showdown-blowout-06ffe2",
+   "text": "That is not a contest! That is a one-sided exorcism! Kogane looked away!",
+   "when": "1v1 showdown: blowout"
+  },
+  {
+   "id": "showdown-blowout-610add",
+   "text": "BLOWOUT! Kogane is calling the clean-up crew! Ijichi, bring the car!",
+   "when": "1v1 showdown: blowout"
+  },
+  {
+   "id": "showdown-clear-97a58a",
+   "text": "Not even close! Kogane awards the points with no hesitation!",
+   "when": "1v1 showdown: clear"
+  },
+  {
+   "id": "showdown-clear-a45e8a",
+   "text": "A clear win! The losing side should consider a new technique!",
+   "when": "1v1 showdown: clear"
+  },
+  {
+   "id": "showdown-close-572aa8",
+   "text": "Close! Very close! But Kogane counts points, not feelings!",
+   "when": "1v1 showdown: close"
+  },
+  {
+   "id": "showdown-close-5ad7d6",
+   "text": "Won by a hair! Kogane needed a magnifying glass for that one!",
+   "when": "1v1 showdown: close"
+  },
+  {
+   "id": "winner-tie-68857d",
+   "text": "A TIE?! Exactly the same aura?! Kogane is adding a new rule: you both have to share the trophy!",
+   "when": "1v1 winner: tie"
+  },
+  {
+   "id": "winner-close-7f7733",
+   "text": "By a hair! The closest match Kogane has ever announced! The loser should be proud. A little!",
+   "when": "1v1 winner: close"
+  },
+  {
+   "id": "winner-dominated-543c55",
+   "text": "DOMINATION! The loser has been exorcised! Kogane recommends you go back to Jujutsu High!",
+   "when": "1v1 winner: dominated"
+  },
+  {
+   "id": "winner-normal-fb1623",
+   "text": "We have a winner! The loser put up a fight, but a fight is not points! Kogane has spoken!",
+   "when": "1v1 winner: normal"
+  }
+ ]
+}
