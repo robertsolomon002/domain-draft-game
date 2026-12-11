@@ -11,7 +11,7 @@ Sister game: [Aura Farming Tournament](https://robertsolomon002.github.io/aura-f
 
 ## Play it
 
-- **Online:** https://robertsolomon002.github.io/domain-draft/
+- **Online:** https://robertsolomon002.github.io/domain-draft-game/
 - **On iPhone:** open that link in Safari, Share > Add to Home Screen. Works offline after one visit.
 - **On a computer:** double-click `index.html`.
 
