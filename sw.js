@@ -2,9 +2,9 @@
 // Bump CACHE on every update or installed phones keep the old version.
 // Shares an origin with the aura game, so it only ever deletes its own "dd-" caches.
 const PREFIX = "dd-";
-const CACHE = PREFIX + "v1";
+const CACHE = PREFIX + "v2";
 const SHELL = ["./", "index.html", "style.css", "game.js", "data.js", "manifest.webmanifest", "apple-touch-icon.png", "icon-192.png", "icon-512.png"];
-const PICS = ["images/gojo.jpg"];
+const PICS = ["images/gojo.jpg", "images/sukuna.jpg", "images/yuta.jpg", "images/toji.jpg", "images/kenjaku.jpg", "images/yuji.jpg", "images/megumi.jpg", "images/geto.jpg", "images/mahito.jpg", "images/jogo.jpg", "images/hakari.jpg", "images/higuruma.jpg", "images/todo.jpg", "images/choso.jpg", "images/nanami.jpg", "images/kashimo.jpg", "images/yuki.jpg", "images/hanami.jpg", "images/uraume.jpg", "images/nobara.jpg", "images/inumaki.jpg", "images/panda.jpg", "images/meimei.jpg", "images/dagon.jpg", "images/yaga.jpg", "images/takaba.jpg", "images/miwa.jpg", "images/junpei.jpg", "images/ijichi.jpg", "images/naoya.jpg", "images/maki.jpg", "images/ishigori.jpg"];
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(async c => {
   await c.addAll(SHELL);
   await Promise.all(PICS.map(p => c.add(p).catch(() => {}))); // a missing picture shouldn't break install
